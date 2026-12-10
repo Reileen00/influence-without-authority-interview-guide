@@ -1,0 +1,7 @@
+{
+  "name": "influence-without-authority-interview-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guide and practice page for interview questions about disagreeing with senior engineers",
+  "scripts": { "test": "node --test" }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Influence without authority: interview practice</title>
+  <link rel="stylesheet" href="src/practice-page.css">
+</head>
+<body>
+  <h1>Tell me about a time you disagreed with a senior engineer</h1>
+  <p>Draft your answer, then check it against what interviewers look for.</p>
+
+  <h2>What interviewers are looking for</h2>
+  <ul id="signals"></ul>
+
+  <h2>Your STAR answer</h2>
+  <label for="situation">Situation</label><textarea id="situation" placeholder="Who disagreed, about what, and what was at stake?"></textarea>
+  <label for="task">Task</label><textarea id="task" placeholder="What did you need to achieve?"></textarea>
+  <label for="action">Action</label><textarea id="action" placeholder="What did you do to listen, gather evidence and reach a decision?"></textarea>
+  <label for="result">Result</label><textarea id="result" placeholder="What changed, in numbers?"></textarea>
+  <button id="check" type="button">Check my answer</button>
+  <button id="load-sample" type="button">Load sample</button>
+
+  <section id="feedback" aria-live="polite" hidden>
+    <h2 id="score"></h2>
+    <ul id="signal-results"></ul>
+    <h3 id="tips-heading">To improve</h3>
+    <ul id="tips"></ul>
+    <p>This looks for key words, so treat it as a checklist and not a grade.</p>
+  </section>
+
+  <script src="src/answer-scorer.js"></script>
+  <script src="src/sample-answer.js"></script>
+  <script src="src/practice-page.js"></script>
+</body>
+</html>
